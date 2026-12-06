@@ -56,14 +56,10 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Eswar-hub-c&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eswar-hub-c&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Eswar-hub-c&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eswar-hub-c&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Eswar-hub-c&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-⭐ **Always Learning | Always Building | Engineering the Future**
+  <img src="https://streak-stats.demolab.com?user=Eswar-hub-c&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>⭐ **Always Learning | Always Building | Engineering the Future**
